@@ -1,0 +1,11 @@
+# Secrets, pictures of real people and everything that is made again anyway
+.env
+.venv/
+venv/
+media/
+livedetection/media/
+livedetection/data/
+**/__pycache__/
+tests/
+Dockerfile
+.dockerignore

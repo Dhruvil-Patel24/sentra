@@ -1,0 +1,34 @@
+{
+  "name": "sentra",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "workspaces": [
+    "shared",
+    "admin",
+    "user"
+  ],
+  "scripts": {
+    "admin": "npm start -w admin",
+    "user": "npm start -w user",
+    "build": "npm run build -w admin && npm run build -w user",
+    "test": "npm test -w admin && npm test -w user",
+    "lint": "oxlint shared admin user",
+    "format": "prettier --write \"{shared,admin,user}/**/*.{js,jsx,html,json}\" package.json"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.7.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.1",
+    "@vitejs/plugin-react": "^6.4.0",
+    "jsdom": "^31.3.0",
+    "oxlint": "^1.99.0",
+    "prettier": "^3.6.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "prettier": {
+    "singleQuote": true,
+    "printWidth": 120
+  }
+}

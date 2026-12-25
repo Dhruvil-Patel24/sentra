@@ -1,0 +1,8 @@
+# For docker/web.Dockerfile, which needs only the web apps. The server has its own list in server/.dockerignore.
+.git/
+server/
+**/node_modules/
+**/build/
+*.md
+*.html
+!**/index.html
